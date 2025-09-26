@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@layer base {
+  body {
+    @apply text-lg bg-[#181818] font-medium text-[#f3f3f3];
+  }
+}
+@layer utilities {
+  .text-primary {
+    @apply text-[#26ffcb];
+  }
+}
